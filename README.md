@@ -17,7 +17,7 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
       src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
     />
   </a>
-  <a href="https://www.instagram.com/laraa_sabrinaa/">
+  <a href="https://www.instagram.com/larasabrina.dev?jplx=MXdnajY1ZmloanI3YQ==">
     <img
       alt="Instagram"
       title="Instagram"
