@@ -2,7 +2,7 @@
 
 **`Desenvolvedora em Formação|Estudante de Tecnologia 💻`**
 
-Olá! Me chamo **Lara Sabrina da Silva Costa**, sou natural do Maranhão e sou apaixonada por tecnologia e inovação. Atualmente, sou estudante do **Bacharelado Interdisciplinar em Ciência e Tecnologia (BICT) na Universidade Federal do Maranhão (UFMA)**.
+Olá! Me chamo **Lara Sabrina da Silva Costa**, sou de São Luís-MA e sou apaixonada por tecnologia e inovação. Atualmente, sou estudante do **Bacharelado Interdisciplinar em Ciência e Tecnologia (BICT) na Universidade Federal do Maranhão (UFMA)**.
 
 Tenho interesse pela área de desenvolvimento de software, programação, banco de dados e desenvolvimento web. Ao longo da minha trajetória acadêmica, venho adquirindo conhecimentos e desenvolvendo projetos práticos, buscando aprimorar minhas habilidades e transformar ideias em soluções tecnológicas.Estou em constante aprendizado, sempre em busca de novos desafios e oportunidades para crescer profissionalmente na área de tecnologia.
 
