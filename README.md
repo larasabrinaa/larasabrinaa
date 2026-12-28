@@ -117,12 +117,12 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
   <a href="https://www.linkedin.com/in/lara-sabrina-677208227" target="_blank"><img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.instagram.com/larasabrina.dev?jplx=MXdnajY1ZmloanI3YQ==" target="_blank"><img alt="Instagram" title="Instagram" src="https://img.shields.io/badge/Instagram-9333EA?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://github.com/larasabrinaa" target="_blank"><img alt="GitHub" title="Siga-me no GitHub" src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <p><strong>BICT na UFMA • São Luís - MA</strong><br/>Transformando ideias em soluções tecnológicas por meio de código, web e dados.</p>
+  <p><strong>BICT na UFMA • São Luís - MA</strong><br/> Diário de código & projetos</p>
 </div>
 
 ---
 
-## 💜 Trajetória
+## 🙋🏽‍♀️ Trajetória
 
 Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia e inovação. Atualmente, sou estudante do **Bacharelado Interdisciplinar em Ciência e Tecnologia (BICT)** na **Universidade Federal do Maranhão (UFMA)**, com interesse em **desenvolvimento de software, programação, banco de dados e desenvolvimento web**. Ao longo da graduação, venho desenvolvendo projetos práticos para transformar ideias em soluções tecnológicas, sempre em busca de novos desafios e aprendizado constante.
 
