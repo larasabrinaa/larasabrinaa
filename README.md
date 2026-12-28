@@ -152,7 +152,7 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+## 🤖 Linguagens e Tecnologias
 
 <img 
     align="left" 
@@ -214,14 +214,14 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
 <br/>
 <br/>
 
-### 🎯 Estudos Atuais
+## 🎯 Estudos Atuais
 * **Desenvolvimento Web:** HTML, CSS e JavaScript
 * **Programação e Lógica:** GDScript
 * **Versionamento e Fluxo:** Git e GitHub
 
 ---
 
-### 📊 Estatísticas
+## 📊 Estatísticas
 
 <div align="center">
   <img height="175em" src="https://github-stats-extended.vercel.app/api?username=larasabrinaa&show_icons=true&bg_color=130d1d&title_color=c084fc&icon_color=a855f7&text_color=f3e8ff&border_color=581c87&include_all_commits=true" alt="Estatísticas do GitHub" />
