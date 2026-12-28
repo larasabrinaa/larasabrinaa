@@ -197,20 +197,7 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
 
 ---
 
-## 🛠️ Projetos
-
-> Substitua os nomes, descrições e links abaixo pelos seus repositórios reais no GitHub.
-
-| Projeto | O que é | Status |
-| :--- | :--- | :--- |
-| [Projeto Web 1](https://github.com/larasabrinaa) | Aplicação web desenvolvida com HTML, CSS e JavaScript | Em evolução |
-| [Scripts & Lógica em Python](https://github.com/larasabrinaa) | Exercícios e soluções práticas em Python | Em evolução |
-| [Banco de Dados MySQL](https://github.com/larasabrinaa) | Modelagem de tabelas e consultas SQL | Em andamento |
-| [Jogo / Protótipo em Godot](https://github.com/larasabrinaa) | Projeto experimental utilizando GDScript | Em evolução |
-
----
-
-## 📊 Estatísticas no GitHub
+### 📊 Estatísticas
 
 <div align="center">
   <img height="175em" src="https://github-stats-extended.vercel.app/api?username=larasabrinaa&show_icons=true&bg_color=130d1d&title_color=c084fc&icon_color=a855f7&text_color=f3e8ff&border_color=581c87&include_all_commits=true" alt="Estatísticas do GitHub" />
