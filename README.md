@@ -97,7 +97,6 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
 />
 
 <br/>
-<br/>
 
 ## 🎯 Estudos Atuais
 * **Desenvolvimento Web:** HTML, CSS e JavaScript
