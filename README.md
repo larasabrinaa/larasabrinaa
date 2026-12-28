@@ -190,10 +190,9 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
 <br/>
 <br/>
 
-### 🔮 Foco & Estudos Atuais
+### 🎯 Estudos Atuais
 * **Desenvolvimento Web:** HTML, CSS e JavaScript
-* **Programação e Lógica:** Python e GDScript
-* **Banco de Dados:** Modelagem e consultas com MySQL
+* **Programação e Lógica:** GDScript
 * **Versionamento e Fluxo:** Git e GitHub
 
 ---
