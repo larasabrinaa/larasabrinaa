@@ -140,8 +140,6 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
     />
   </a>
 </p>
-  
-  <p><strong>BICT na UFMA • São Luís - MA</strong></p>
 </div>
 
 ---
