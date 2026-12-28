@@ -113,34 +113,12 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3D0C4A,100:8F32A9&height=165&section=header&text=Lara%20Sabrina&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Tecnologia&descAlignY=63&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=larasabrinadev@gmail.com" target="_blank"><img alt="Gmail" title="Gmail" src="https://img.shields.io/badge/Gmail-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/lara-sabrina-677208227" target="_blank"><img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/larasabrina.dev?jplx=MXdnajY1ZmloanI3YQ==" target="_blank"><img alt="Instagram" title="Instagram" src="https://img.shields.io/badge/Instagram-9333EA?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://github.com/larasabrinaa" target="_blank"><img alt="GitHub" title="Siga-me no GitHub" src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <p><strong>BICT na UFMA • São Luís - MA</strong><br/>Transformando ideias em soluções tecnológicas por meio de código, web e dados.</p>
 </div>
-
-<p align="left">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=larasabrinadev@gmail.com" target="_blank">
-    <img alt="Gmail" title="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/lara-sabrina-677208227">
-    <img
-      alt="LinkedIn"
-      title="LinkedIn"
-      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-    />
-  </a>
-  <a href="https://www.instagram.com/larasabrina.dev?jplx=MXdnajY1ZmloanI3YQ==">
-    <img
-      alt="Instagram"
-      title="Instagram"
-      src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-    />
-  </a>
-  <a href="https://github.com/larasabrinaa">
-    <img
-      alt="Siga-me"
-      title="Siga-me no GitHub"
-      src="https://img.shields.io/badge/-Siga--me-4F4F4F?style=for-the-badge&logo=github&logoColor=white"
-    />
-  </a>
-</p>
 
 
 ---
