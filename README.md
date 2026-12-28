@@ -117,7 +117,7 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b144a,100:9a68cc&height=165&section=header&text=Lara%20Sabrina&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Tecnologia&descAlignY=63&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b144a,100:9a68cc&height=165&section=header&text=Lara%20Sabrina&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante de Ciência e %20de%20Tecnologia&descAlignY=63&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
 
   <p align="left">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=larasabrinadev@gmail.com" target="_blank">
