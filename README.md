@@ -111,7 +111,9 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8F32A9,100:3D0C4A&height=110&section=footer" alt="Rodapé roxo" width="100%"/>
+</p>
 
 
 
