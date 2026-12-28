@@ -115,9 +115,12 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
 
 
 
-
-
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3D0C4A,100:8F32A9&height=190&section=header&text=Lara%20Sabrina&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Tecnologia&descAlignY=68&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
+</p>
+
+
+<!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=160&section=header&text=Lara%20Sabrina&fontSize=42&fontColor=ffffff&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Tecnologia&descAlignY=65&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
 </p>
 
@@ -143,9 +146,16 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
 
 ---
 
+
+
+
+
+
+
+
 ## 💜 Trajetória
 
-Olá! Me chamo **Lara Sabrina da Silva Costa**, sou de **São Luís - MA** e sou apaixonada por tecnologia e inovação. Atualmente, sou estudante do **Bacharelado Interdisciplinar em Ciência e Tecnologia (BICT)** na **Universidade Federal do Maranhão (UFMA)**.
+Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia e inovação. Atualmente, sou estudante do **Bacharelado Interdisciplinar em Ciência e Tecnologia (BICT)** na **Universidade Federal do Maranhão (UFMA)**.
 
 Tenho interesse pela área de desenvolvimento de software, programação, banco de dados e desenvolvimento web. Ao longo da minha trajetória acadêmica, venho adquirindo conhecimentos e desenvolvendo projetos práticos, buscando aprimorar minhas habilidades e transformar ideias em soluções tecnológicas. Estou em constante aprendizado, sempre em busca de novos desafios e oportunidades para crescer profissionalmente na área de tecnologia.
 
