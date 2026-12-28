@@ -115,6 +115,11 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
 </div>
 
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3C0061,100:c084fc&height=120&section=footer" alt="Rodapé Lara Sabrina" width="100%"/>
+</div>
+
+
 
 
 
