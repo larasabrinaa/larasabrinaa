@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b144a,100:9a68cc&height=165&section=header&text=Lara%20Sabrina&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Ci%C3%AAncia%20e%20Tecnologia%20na%20UFMA%20-%20MA&descAlignY=63&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3C0061,100:c084fc&height=165&section=header&text=Lara%20Sabrina&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Ci%C3%AAncia%20e%20Tecnologia%20na%20UFMA%20-%20MA&descAlignY=63&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
 
   <p align="left">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=larasabrinadev@gmail.com" target="_blank">
@@ -28,6 +28,7 @@
   </a>
 </p>
 </div>
+
 
 ---
 
@@ -113,37 +114,7 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
   <img height="175em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=larasabrinaa&layout=compact&bg_color=130d1d&title_color=c084fc&icon_color=a855f7&text_color=f3e8ff&border_color=581c87&langs_count=8" alt="Linguagens mais usadas" />
 </div>
 
--------------------------------------------------------------------------------------------------------
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3C0061,100:c084fc&height=165&section=header&text=Lara%20Sabrina&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Ci%C3%AAncia%20e%20Tecnologia%20na%20UFMA%20-%20MA&descAlignY=63&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
 
-  <p align="left">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=larasabrinadev@gmail.com" target="_blank">
-    <img alt="Gmail" title="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/lara-sabrina-677208227">
-    <img
-      alt="LinkedIn"
-      title="LinkedIn"
-      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-    />
-  </a>
-  <a href="https://www.instagram.com/larasabrina.dev?jplx=MXdnajY1ZmloanI3YQ==">
-    <img
-      alt="Instagram"
-      title="Instagram"
-      src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-    />
-  </a>
-  <a href="https://github.com/larasabrinaa">
-    <img
-      alt="Siga-me"
-      title="Siga-me no GitHub"
-      src="https://img.shields.io/badge/-Siga--me-4F4F4F?style=for-the-badge&logo=github&logoColor=white"
-    />
-  </a>
-</p>
-</div>
 
 
 
