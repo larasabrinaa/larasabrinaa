@@ -120,21 +120,14 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
   <p><strong>BICT na UFMA • São Luís - MA</strong><br/>Transformando ideias em soluções tecnológicas por meio de código, web e dados.</p>
 </div>
 
-
 ---
-
-
-
-
-
-
-
 
 ## 💜 Trajetória
 
-Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia e inovação. Atualmente, sou estudante do **Bacharelado Interdisciplinar em Ciência e Tecnologia (BICT)** na **Universidade Federal do Maranhão (UFMA)**.
+Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia e inovação. Atualmente, sou estudante do **Bacharelado Interdisciplinar em Ciência e Tecnologia (BICT)** na **Universidade Federal do Maranhão (UFMA)**, com interesse em **desenvolvimento de software, programação, banco de dados e desenvolvimento web**. Ao longo da graduação, venho desenvolvendo projetos práticos para transformar ideias em soluções tecnológicas, sempre em busca de novos desafios e aprendizado constante.
 
-Tenho interesse pela área de desenvolvimento de software, programação, banco de dados e desenvolvimento web. Ao longo da minha trajetória acadêmica, venho adquirindo conhecimentos e desenvolvendo projetos práticos, buscando aprimorar minhas habilidades e transformar ideias em soluções tecnológicas. Estou em constante aprendizado, sempre em busca de novos desafios e oportunidades para crescer profissionalmente na área de tecnologia.
+
+
 
 ---
 
