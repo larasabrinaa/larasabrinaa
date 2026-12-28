@@ -101,7 +101,7 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
 <br/>
 
 ## 🎯 Estudos Atuais
-* **Desenvolvimento Web:** HTML, CSS e JavaScript
+* **Desenvolvimento Web:** HTML, CSS, JavaScript e React
 * **Programação e Lógica:** GDScript
 * **Versionamento e Fluxo:** Git e GitHub
 
