@@ -114,12 +114,6 @@ Olá! Me chamo **Lara Sabrina da Silva Costa**, e sou apaixonada por tecnologia 
 </div>
 
 
-      title="Siga-me no GitHub"
-      src="https://img.shields.io/badge/-Siga--me-4F4F4F?style=for-the-badge&logo=github&logoColor=white"
-    />
-  </a>
-</p>
-</div>
 
 
 
