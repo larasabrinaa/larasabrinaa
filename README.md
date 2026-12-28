@@ -111,14 +111,16 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3D0C4A,100:8F32A9&height=190&section=header&text=Lara%20Sabrina&fontSize=44&fontColor=ffffff&fontAlignY=44&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Tecnologia&descAlignY=64&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
-</p>
-
 <p align="center">
   <strong>BICT na UFMA • São Luís - MA</strong><br/>
   Transformando ideias em soluções tecnológicas por meio de código, web e dados.
 </p>
+</p>
+
 
 <p align="left">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=larasabrinadev@gmail.com" target="_blank">
