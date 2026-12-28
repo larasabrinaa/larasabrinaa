@@ -116,13 +116,7 @@ Tenho interesse pela área de desenvolvimento de software, programação, banco 
 </p>
 
 
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3D0C4A,100:8F32A9&height=190&section=header&text=Lara%20Sabrina&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Tecnologia&descAlignY=68&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
-</p>
-
-
-<!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=160&section=header&text=Lara%20Sabrina&fontSize=42&fontColor=ffffff&desc=Desenvolvedora%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20Tecnologia&descAlignY=65&descSize=16" alt="Banner Lara Sabrina" width="100%"/>
 </p>
 
